@@ -10,7 +10,7 @@ features, no volume: each candle is 4 numbers `log(open/high/low/close / prev_cl
 ## Quick start (one command)
 
 ```bash
-git clone https://github.com/OWNER/gold-lstm-live.git && cd gold-lstm-live && pip install -r requirements.txt && python predict_live.py --source binance --symbol PAXGUSDT
+git clone https://github.com/galahad-mamad/gold-lstm-live.git && cd gold-lstm-live && pip install -r requirements.txt && python predict_live.py --source binance --symbol PAXGUSDT
 ```
 
 Requirements: Python 3.9+ and ~2 GB disk for PyTorch (CPU build is enough).
